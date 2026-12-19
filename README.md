@@ -2,6 +2,8 @@
 
 Servicio web de machine learning que estima la probabilidad de que un cliente de un banco contrate un **depósito a plazo** después de una campaña de marketing telefónico.
 
+**English version:** [README_EN.md](README_EN.md)
+
 **Servicio en vivo:** <https://bank-marketing-capstone.vercel.app>
 
 [![Python](https://img.shields.io/badge/Python-3.13%2B-blue)](https://www.python.org/)
